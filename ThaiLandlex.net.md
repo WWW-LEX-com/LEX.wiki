@@ -1,0 +1,1 @@
+[ThaiLandlex.net](https://dotnet.microsoft.com/en-us/learn/dotnet/hello-world-tutorial/next)[Wikiclone_lex](git  clone  https://gerrit.wikimedia.org/r/mediawiki/core.git  mediawiki   git  )
