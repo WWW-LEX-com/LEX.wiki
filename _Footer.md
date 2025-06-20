@@ -1,1 +1,0 @@
-[หุ้นเล็ก](https://www.tradingview.com/chart/)
